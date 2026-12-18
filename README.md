@@ -44,6 +44,34 @@ Shell     zsh
 ### `~ ❯ ls ~/projects --sort=impact`
 
 <details open>
+<summary><code>Evidentia/</code> &nbsp;·&nbsp; java / python / solidity &nbsp;·&nbsp; tamper-evident document vault</summary>
+<br>
+
+```text
+Secure digital document management system for legal and investigation records.
+Pre- and post-upload tamper detection with an AI analysis layer.
+```
+
+<a href="https://github.com/suryaanshs007/Evidentia"><img src="https://img.shields.io/github/stars/suryaanshs007/Evidentia?style=flat-square&label=%E2%98%85&color=A58BD6&labelColor=11171F" alt="stars" /></a>
+<a href="https://github.com/suryaanshs007/Evidentia/commits"><img src="https://img.shields.io/github/last-commit/suryaanshs007/Evidentia?style=flat-square&label=last%20commit&color=8AB4C8&labelColor=11171F" alt="last commit" /></a>
+
+</details>
+
+<details>
+<summary><code>Foliolet/</code> &nbsp;·&nbsp; python / java / solidity &nbsp;·&nbsp; selective merkle-proof vault</summary>
+<br>
+
+```text
+Share the fact, not the file.
+Custodial document vault with selective Merkle proofs and on-chain commitments.
+```
+
+<a href="https://github.com/legoambarish/Foliolet"><img src="https://img.shields.io/github/stars/legoambarish/Foliolet?style=flat-square&label=%E2%98%85&color=A58BD6&labelColor=11171F" alt="stars" /></a>
+<a href="https://github.com/legoambarish/Foliolet/commits"><img src="https://img.shields.io/github/last-commit/legoambarish/Foliolet?style=flat-square&label=last%20commit&color=8AB4C8&labelColor=11171F" alt="last commit" /></a>
+
+</details>
+
+<details>
 <summary><code>Purple-Rain/</code> &nbsp;·&nbsp; lua &nbsp;·&nbsp; hyprland dotfiles</summary>
 <br>
 
