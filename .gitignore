@@ -1,2 +1,4 @@
 .idea/
 suryaanshs007.iml
+.DS_Store
+__pycache__/
